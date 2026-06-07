@@ -1,0 +1,174 @@
+{
+  "generated_at": "2026-05-28T20:32:41.155711+00:00",
+  "total_signals": 117,
+  "win_rate": 63.25,
+  "average_rr_achieved": 0.2837,
+  "profit_factor": 2.247,
+  "expectancy_per_trade": 0.3405,
+  "per_symbol": {
+    "TNA": {
+      "signals": 55,
+      "win_rate": 61.82,
+      "average_rr_achieved": 0.315,
+      "profit_factor": 2.2867,
+      "expectancy_per_trade": 0.4148
+    },
+    "TQQQ": {
+      "signals": 62,
+      "win_rate": 64.52,
+      "average_rr_achieved": 0.2559,
+      "profit_factor": 2.1975,
+      "expectancy_per_trade": 0.2746
+    }
+  },
+  "per_setup": {
+    "flow_continuation": {
+      "signals": 117,
+      "win_rate": 63.25,
+      "average_rr_achieved": 0.2837,
+      "profit_factor": 2.247,
+      "expectancy_per_trade": 0.3405
+    }
+  },
+  "per_direction": {
+    "long": {
+      "signals": 117,
+      "win_rate": 63.25,
+      "average_rr_achieved": 0.2837,
+      "profit_factor": 2.247,
+      "expectancy_per_trade": 0.3405
+    }
+  },
+  "per_score_bucket": {
+    "80-89": {
+      "signals": 107,
+      "win_rate": 60.75,
+      "average_rr_achieved": 0.2327,
+      "profit_factor": 1.9898,
+      "expectancy_per_trade": 0.2938
+    },
+    "90-99": {
+      "signals": 10,
+      "win_rate": 90.0,
+      "average_rr_achieved": 0.8295,
+      "profit_factor": 46.2992,
+      "expectancy_per_trade": 0.8403
+    }
+  },
+  "per_regime": {
+    "bearish_vwap": {
+      "signals": 3,
+      "win_rate": 66.67,
+      "average_rr_achieved": 0.248,
+      "profit_factor": 2.0079,
+      "expectancy_per_trade": 0.2177
+    },
+    "bull_trend": {
+      "signals": 69,
+      "win_rate": 62.32,
+      "average_rr_achieved": 0.2464,
+      "profit_factor": 1.8875,
+      "expectancy_per_trade": 0.2913
+    },
+    "bullish_vwap": {
+      "signals": 38,
+      "win_rate": 65.79,
+      "average_rr_achieved": 0.3206,
+      "profit_factor": 3.1836,
+      "expectancy_per_trade": 0.4067
+    },
+    "neutral_chop": {
+      "signals": 7,
+      "win_rate": 57.14,
+      "average_rr_achieved": 0.4665,
+      "profit_factor": 3.3036,
+      "expectancy_per_trade": 0.5196
+    }
+  },
+  "per_volatility_regime": {
+    "high_vol": {
+      "signals": 39,
+      "win_rate": 61.54,
+      "average_rr_achieved": 0.2967,
+      "profit_factor": 2.3391,
+      "expectancy_per_trade": 0.3556
+    },
+    "normal_vol": {
+      "signals": 78,
+      "win_rate": 64.1,
+      "average_rr_achieved": 0.2772,
+      "profit_factor": 2.2029,
+      "expectancy_per_trade": 0.333
+    }
+  },
+  "per_combined_regime": {
+    "bearish_vwap_normal_vol": {
+      "signals": 3,
+      "win_rate": 66.67,
+      "average_rr_achieved": 0.248,
+      "profit_factor": 2.0079,
+      "expectancy_per_trade": 0.2177
+    },
+    "bull_trend_high_vol": {
+      "signals": 23,
+      "win_rate": 60.87,
+      "average_rr_achieved": 0.2271,
+      "profit_factor": 1.6271,
+      "expectancy_per_trade": 0.2099
+    },
+    "bull_trend_normal_vol": {
+      "signals": 46,
+      "win_rate": 63.04,
+      "average_rr_achieved": 0.256,
+      "profit_factor": 2.0216,
+      "expectancy_per_trade": 0.332
+    },
+    "bullish_vwap_high_vol": {
+      "signals": 12,
+      "win_rate": 66.67,
+      "average_rr_achieved": 0.4736,
+      "profit_factor": 5.6602,
+      "expectancy_per_trade": 0.667
+    },
+    "bullish_vwap_normal_vol": {
+      "signals": 26,
+      "win_rate": 65.38,
+      "average_rr_achieved": 0.25,
+      "profit_factor": 2.3899,
+      "expectancy_per_trade": 0.2865
+    },
+    "neutral_chop_high_vol": {
+      "signals": 4,
+      "win_rate": 50.0,
+      "average_rr_achieved": 0.1663,
+      "profit_factor": 2.1029,
+      "expectancy_per_trade": 0.2594
+    },
+    "neutral_chop_normal_vol": {
+      "signals": 3,
+      "win_rate": 66.67,
+      "average_rr_achieved": 0.8667,
+      "profit_factor": 5.0746,
+      "expectancy_per_trade": 0.8665
+    }
+  },
+  "start_date": "2025-05-20",
+  "end_date": "2026-05-19",
+  "symbols": [
+    "TNA",
+    "TQQQ",
+    "SPY"
+  ],
+  "benchmark": "SPY",
+  "feed": "iex",
+  "timeout_minutes": 60,
+  "entry_start_time": "09:35",
+  "entry_end_time": "11:59",
+  "min_score": 80.0,
+  "max_score": 95.0,
+  "blocked_market_regimes": [],
+  "blocked_volatility_regimes": [
+    "low_vol"
+  ],
+  "backtest_dedupe": "daily_symbol_direction"
+}

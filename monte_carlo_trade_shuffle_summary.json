@@ -1,0 +1,18 @@
+{
+  "n_sims": 10000,
+  "trades": 634,
+  "initial_equity": 10000.0,
+  "leverage": 3.0,
+  "mean_max_drawdown_pct": 29.049923957328893,
+  "median_max_drawdown_pct": 28.10800738911947,
+  "p10_max_drawdown_pct": 22.075828897268195,
+  "p90_max_drawdown_pct": 37.37851195327116,
+  "p95_max_drawdown_pct": 40.489493091235786,
+  "p99_max_drawdown_pct": 46.43156201277931,
+  "prob_dd_gt_10_pct": 100.0,
+  "prob_dd_gt_15_pct": 99.99,
+  "prob_dd_gt_20_pct": 96.99,
+  "mean_final_equity": 108594.04976194716,
+  "p10_final_equity": 108594.049761947,
+  "p90_final_equity": 108594.04976194733
+}

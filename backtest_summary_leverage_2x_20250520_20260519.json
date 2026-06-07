@@ -1,0 +1,1248 @@
+{
+  "generated_at": "2026-06-01T20:47:44.392073+00:00",
+  "total_signals": 117,
+  "win_rate": 88.89,
+  "average_rr_achieved": 0.1935,
+  "profit_factor": 3.7038,
+  "expectancy_per_trade": 0.2487,
+  "per_symbol": {
+    "TNA": {
+      "signals": 55,
+      "win_rate": 89.09,
+      "average_rr_achieved": 0.2133,
+      "profit_factor": 4.1656,
+      "expectancy_per_trade": 0.3096
+    },
+    "TQQQ": {
+      "signals": 62,
+      "win_rate": 88.71,
+      "average_rr_achieved": 0.176,
+      "profit_factor": 3.2425,
+      "expectancy_per_trade": 0.1948
+    }
+  },
+  "per_setup": {
+    "flow_continuation": {
+      "signals": 117,
+      "win_rate": 88.89,
+      "average_rr_achieved": 0.1935,
+      "profit_factor": 3.7038,
+      "expectancy_per_trade": 0.2487
+    }
+  },
+  "per_direction": {
+    "long": {
+      "signals": 117,
+      "win_rate": 88.89,
+      "average_rr_achieved": 0.1935,
+      "profit_factor": 3.7038,
+      "expectancy_per_trade": 0.2487
+    }
+  },
+  "per_score_bucket": {
+    "80-89": {
+      "signals": 107,
+      "win_rate": 87.85,
+      "average_rr_achieved": 0.1553,
+      "profit_factor": 3.0712,
+      "expectancy_per_trade": 0.2084
+    },
+    "90-99": {
+      "signals": 10,
+      "win_rate": 100.0,
+      "average_rr_achieved": 0.6019,
+      "profit_factor": null,
+      "expectancy_per_trade": 0.6808
+    }
+  },
+  "per_regime": {
+    "bearish_vwap": {
+      "signals": 3,
+      "win_rate": 100.0,
+      "average_rr_achieved": 0.3755,
+      "profit_factor": null,
+      "expectancy_per_trade": 0.4517
+    },
+    "bull_trend": {
+      "signals": 69,
+      "win_rate": 92.75,
+      "average_rr_achieved": 0.2457,
+      "profit_factor": 4.8337,
+      "expectancy_per_trade": 0.3123
+    },
+    "bullish_vwap": {
+      "signals": 38,
+      "win_rate": 84.21,
+      "average_rr_achieved": 0.1202,
+      "profit_factor": 2.442,
+      "expectancy_per_trade": 0.145
+    },
+    "neutral_chop": {
+      "signals": 7,
+      "win_rate": 71.43,
+      "average_rr_achieved": -0.0006,
+      "profit_factor": 1.5204,
+      "expectancy_per_trade": 0.0982
+    }
+  },
+  "per_volatility_regime": {
+    "high_vol": {
+      "signals": 39,
+      "win_rate": 82.05,
+      "average_rr_achieved": 0.206,
+      "profit_factor": 2.7501,
+      "expectancy_per_trade": 0.2601
+    },
+    "normal_vol": {
+      "signals": 78,
+      "win_rate": 92.31,
+      "average_rr_achieved": 0.1873,
+      "profit_factor": 4.816,
+      "expectancy_per_trade": 0.2431
+    }
+  },
+  "per_combined_regime": {
+    "bearish_vwap_normal_vol": {
+      "signals": 3,
+      "win_rate": 100.0,
+      "average_rr_achieved": 0.3755,
+      "profit_factor": null,
+      "expectancy_per_trade": 0.4517
+    },
+    "bull_trend_high_vol": {
+      "signals": 23,
+      "win_rate": 86.96,
+      "average_rr_achieved": 0.2663,
+      "profit_factor": 3.0731,
+      "expectancy_per_trade": 0.317
+    },
+    "bull_trend_normal_vol": {
+      "signals": 46,
+      "win_rate": 95.65,
+      "average_rr_achieved": 0.2354,
+      "profit_factor": 7.7756,
+      "expectancy_per_trade": 0.31
+    },
+    "bullish_vwap_high_vol": {
+      "signals": 12,
+      "win_rate": 75.0,
+      "average_rr_achieved": 0.181,
+      "profit_factor": 2.7693,
+      "expectancy_per_trade": 0.2352
+    },
+    "bullish_vwap_normal_vol": {
+      "signals": 26,
+      "win_rate": 88.46,
+      "average_rr_achieved": 0.0921,
+      "profit_factor": 2.2075,
+      "expectancy_per_trade": 0.1034
+    },
+    "neutral_chop_high_vol": {
+      "signals": 4,
+      "win_rate": 75.0,
+      "average_rr_achieved": -0.0654,
+      "profit_factor": 1.0433,
+      "expectancy_per_trade": 0.0074
+    },
+    "neutral_chop_normal_vol": {
+      "signals": 3,
+      "win_rate": 66.67,
+      "average_rr_achieved": 0.0858,
+      "profit_factor": 2.0315,
+      "expectancy_per_trade": 0.2194
+    }
+  },
+  "account_curve": {
+    "initial_equity": 10000.0,
+    "final_equity": 17717.87,
+    "total_return_pct": 77.1787,
+    "leverage": 2.0,
+    "exposure_fraction": 2.0,
+    "profit_factor_account": 3.7038,
+    "expectancy_account_pct": 0.4975,
+    "median_account_return_pct": 0.371,
+    "best_account_trade_pct": 5.601,
+    "worst_account_trade_pct": -2.7846,
+    "max_drawdown_pct": 4.7479,
+    "max_drawdown_amount": 634.64,
+    "max_losing_streak": 2,
+    "closed_trade_curve_points": [
+      {
+        "trade": 1,
+        "evaluated_at": "2025-05-21T15:00:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.8667,
+        "account_return_pct": 1.7334,
+        "equity": 10173.34,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 2,
+        "evaluated_at": "2025-05-22T15:55:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.561,
+        "account_return_pct": 1.122,
+        "equity": 10287.48,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 3,
+        "evaluated_at": "2025-05-23T15:35:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0358,
+        "account_return_pct": 0.0716,
+        "equity": 10294.85,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 4,
+        "evaluated_at": "2025-05-27T15:25:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0427,
+        "account_return_pct": 0.0854,
+        "equity": 10303.64,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 5,
+        "evaluated_at": "2025-06-03T14:50:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.3462,
+        "account_return_pct": 0.6924,
+        "equity": 10374.98,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 6,
+        "evaluated_at": "2025-06-03T15:05:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.1096,
+        "account_return_pct": 0.2192,
+        "equity": 10397.73,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 7,
+        "evaluated_at": "2025-06-05T15:25:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.1326,
+        "account_return_pct": 0.2652,
+        "equity": 10425.3,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 8,
+        "evaluated_at": "2025-06-09T14:40:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": -0.6193,
+        "account_return_pct": -1.2386,
+        "equity": 10296.17,
+        "drawdown_pct": 1.2386
+      },
+      {
+        "trade": 9,
+        "evaluated_at": "2025-06-13T15:40:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.431,
+        "account_return_pct": 0.862,
+        "equity": 10384.93,
+        "drawdown_pct": 0.3873
+      },
+      {
+        "trade": 10,
+        "evaluated_at": "2025-06-16T15:05:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.3427,
+        "account_return_pct": 0.6854,
+        "equity": 10456.11,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 11,
+        "evaluated_at": "2025-06-18T15:40:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.4452,
+        "account_return_pct": 0.8904,
+        "equity": 10549.21,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 12,
+        "evaluated_at": "2025-06-23T14:05:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.4814,
+        "account_return_pct": 0.9628,
+        "equity": 10650.77,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 13,
+        "evaluated_at": "2025-06-23T14:10:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.3323,
+        "account_return_pct": 0.6646,
+        "equity": 10721.56,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 14,
+        "evaluated_at": "2025-06-24T15:00:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": -0.2728,
+        "account_return_pct": -0.5456,
+        "equity": 10663.06,
+        "drawdown_pct": 0.5456
+      },
+      {
+        "trade": 15,
+        "evaluated_at": "2025-06-26T14:45:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0306,
+        "account_return_pct": 0.0612,
+        "equity": 10669.59,
+        "drawdown_pct": 0.4847
+      },
+      {
+        "trade": 16,
+        "evaluated_at": "2025-07-01T14:15:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0299,
+        "account_return_pct": 0.0598,
+        "equity": 10675.97,
+        "drawdown_pct": 0.4252
+      },
+      {
+        "trade": 17,
+        "evaluated_at": "2025-07-02T14:45:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.452,
+        "account_return_pct": 0.904,
+        "equity": 10772.48,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 18,
+        "evaluated_at": "2025-07-02T14:55:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0566,
+        "account_return_pct": 0.1132,
+        "equity": 10784.67,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 19,
+        "evaluated_at": "2025-07-10T15:00:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0133,
+        "account_return_pct": 0.0266,
+        "equity": 10787.54,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 20,
+        "evaluated_at": "2025-07-14T15:05:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0653,
+        "account_return_pct": 0.1306,
+        "equity": 10801.63,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 21,
+        "evaluated_at": "2025-07-22T15:30:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.1098,
+        "account_return_pct": 0.2196,
+        "equity": 10825.35,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 22,
+        "evaluated_at": "2025-08-04T14:10:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.2422,
+        "account_return_pct": 0.4844,
+        "equity": 10877.79,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 23,
+        "evaluated_at": "2025-08-06T15:20:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.3543,
+        "account_return_pct": 0.7086,
+        "equity": 10954.87,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 24,
+        "evaluated_at": "2025-08-12T14:30:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.5196,
+        "account_return_pct": 1.0392,
+        "equity": 11068.71,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 25,
+        "evaluated_at": "2025-08-21T14:35:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.1349,
+        "account_return_pct": 0.2698,
+        "equity": 11098.58,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 26,
+        "evaluated_at": "2025-08-22T14:00:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 2.1554,
+        "account_return_pct": 4.3108,
+        "equity": 11577.01,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 27,
+        "evaluated_at": "2025-08-22T14:20:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 1.3892,
+        "account_return_pct": 2.7784,
+        "equity": 11898.67,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 28,
+        "evaluated_at": "2025-09-11T14:00:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0687,
+        "account_return_pct": 0.1374,
+        "equity": 11915.02,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 29,
+        "evaluated_at": "2025-09-17T13:55:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.1684,
+        "account_return_pct": 0.3368,
+        "equity": 11955.15,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 30,
+        "evaluated_at": "2025-09-18T14:10:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.3259,
+        "account_return_pct": 0.6518,
+        "equity": 12033.07,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 31,
+        "evaluated_at": "2025-10-01T14:30:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0145,
+        "account_return_pct": 0.029,
+        "equity": 12036.56,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 32,
+        "evaluated_at": "2025-10-08T14:00:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.2475,
+        "account_return_pct": 0.495,
+        "equity": 12096.14,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 33,
+        "evaluated_at": "2025-10-14T14:30:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.565,
+        "account_return_pct": 1.13,
+        "equity": 12232.83,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 34,
+        "evaluated_at": "2025-10-14T15:40:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 1.1514,
+        "account_return_pct": 2.3028,
+        "equity": 12514.53,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 35,
+        "evaluated_at": "2025-10-17T14:20:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": -1.1377,
+        "account_return_pct": -2.2754,
+        "equity": 12229.77,
+        "drawdown_pct": 2.2754
+      },
+      {
+        "trade": 36,
+        "evaluated_at": "2025-10-20T14:25:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.3492,
+        "account_return_pct": 0.6984,
+        "equity": 12315.18,
+        "drawdown_pct": 1.5929
+      },
+      {
+        "trade": 37,
+        "evaluated_at": "2025-10-23T14:45:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.2072,
+        "account_return_pct": 0.4144,
+        "equity": 12366.22,
+        "drawdown_pct": 1.1851
+      },
+      {
+        "trade": 38,
+        "evaluated_at": "2025-10-29T15:25:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0203,
+        "account_return_pct": 0.0406,
+        "equity": 12371.24,
+        "drawdown_pct": 1.145
+      },
+      {
+        "trade": 39,
+        "evaluated_at": "2025-10-31T14:45:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0214,
+        "account_return_pct": 0.0428,
+        "equity": 12376.53,
+        "drawdown_pct": 1.1027
+      },
+      {
+        "trade": 40,
+        "evaluated_at": "2025-11-04T14:55:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0609,
+        "account_return_pct": 0.1218,
+        "equity": 12391.61,
+        "drawdown_pct": 0.9822
+      },
+      {
+        "trade": 41,
+        "evaluated_at": "2025-11-05T15:00:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.1333,
+        "account_return_pct": 0.2666,
+        "equity": 12424.64,
+        "drawdown_pct": 0.7182
+      },
+      {
+        "trade": 42,
+        "evaluated_at": "2025-11-14T15:00:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.039,
+        "account_return_pct": 0.078,
+        "equity": 12434.33,
+        "drawdown_pct": 0.6408
+      },
+      {
+        "trade": 43,
+        "evaluated_at": "2025-11-14T15:45:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.1697,
+        "account_return_pct": 0.3394,
+        "equity": 12476.54,
+        "drawdown_pct": 0.3036
+      },
+      {
+        "trade": 44,
+        "evaluated_at": "2025-11-21T16:30:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 1.1113,
+        "account_return_pct": 2.2226,
+        "equity": 12753.84,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 45,
+        "evaluated_at": "2025-11-24T15:00:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.2166,
+        "account_return_pct": 0.4332,
+        "equity": 12809.09,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 46,
+        "evaluated_at": "2025-11-24T15:05:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.1797,
+        "account_return_pct": 0.3594,
+        "equity": 12855.13,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 47,
+        "evaluated_at": "2025-11-25T15:15:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 1.1277,
+        "account_return_pct": 2.2554,
+        "equity": 13145.06,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 48,
+        "evaluated_at": "2025-11-26T16:35:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.1839,
+        "account_return_pct": 0.3678,
+        "equity": 13193.41,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 49,
+        "evaluated_at": "2025-12-01T16:45:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.2121,
+        "account_return_pct": 0.4242,
+        "equity": 13249.37,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 50,
+        "evaluated_at": "2025-12-02T16:00:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": -0.7031,
+        "account_return_pct": -1.4062,
+        "equity": 13063.06,
+        "drawdown_pct": 1.4062
+      },
+      {
+        "trade": 51,
+        "evaluated_at": "2025-12-03T15:40:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.3558,
+        "account_return_pct": 0.7116,
+        "equity": 13156.02,
+        "drawdown_pct": 0.7046
+      },
+      {
+        "trade": 52,
+        "evaluated_at": "2025-12-04T15:30:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.2812,
+        "account_return_pct": 0.5624,
+        "equity": 13230.01,
+        "drawdown_pct": 0.1462
+      },
+      {
+        "trade": 53,
+        "evaluated_at": "2025-12-05T15:20:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0967,
+        "account_return_pct": 0.1934,
+        "equity": 13255.59,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 54,
+        "evaluated_at": "2025-12-10T15:10:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": -0.7599,
+        "account_return_pct": -1.5198,
+        "equity": 13054.14,
+        "drawdown_pct": 1.5198
+      },
+      {
+        "trade": 55,
+        "evaluated_at": "2025-12-18T16:15:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0191,
+        "account_return_pct": 0.0382,
+        "equity": 13059.12,
+        "drawdown_pct": 1.4822
+      },
+      {
+        "trade": 56,
+        "evaluated_at": "2025-12-19T14:50:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.075,
+        "account_return_pct": 0.15,
+        "equity": 13078.71,
+        "drawdown_pct": 1.3344
+      },
+      {
+        "trade": 57,
+        "evaluated_at": "2025-12-22T15:00:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.6106,
+        "account_return_pct": 1.2212,
+        "equity": 13238.43,
+        "drawdown_pct": 0.1295
+      },
+      {
+        "trade": 58,
+        "evaluated_at": "2026-01-05T15:25:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.4845,
+        "account_return_pct": 0.969,
+        "equity": 13366.71,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 59,
+        "evaluated_at": "2026-01-07T15:35:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": -0.638,
+        "account_return_pct": -1.276,
+        "equity": 13196.15,
+        "drawdown_pct": 1.276
+      },
+      {
+        "trade": 60,
+        "evaluated_at": "2026-01-08T15:30:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": -1.1145,
+        "account_return_pct": -2.229,
+        "equity": 12902.01,
+        "drawdown_pct": 3.4766
+      },
+      {
+        "trade": 61,
+        "evaluated_at": "2026-01-09T15:30:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0543,
+        "account_return_pct": 0.1086,
+        "equity": 12916.02,
+        "drawdown_pct": 3.3717
+      },
+      {
+        "trade": 62,
+        "evaluated_at": "2026-01-12T15:25:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": -0.7121,
+        "account_return_pct": -1.4242,
+        "equity": 12732.07,
+        "drawdown_pct": 4.7479
+      },
+      {
+        "trade": 63,
+        "evaluated_at": "2026-01-12T16:50:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.1945,
+        "account_return_pct": 0.389,
+        "equity": 12781.6,
+        "drawdown_pct": 4.3774
+      },
+      {
+        "trade": 64,
+        "evaluated_at": "2026-01-15T15:55:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 1.0537,
+        "account_return_pct": 2.1074,
+        "equity": 13050.96,
+        "drawdown_pct": 2.3622
+      },
+      {
+        "trade": 65,
+        "evaluated_at": "2026-01-20T15:45:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.6917,
+        "account_return_pct": 1.3834,
+        "equity": 13231.5,
+        "drawdown_pct": 1.0115
+      },
+      {
+        "trade": 66,
+        "evaluated_at": "2026-01-20T16:50:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0382,
+        "account_return_pct": 0.0764,
+        "equity": 13241.61,
+        "drawdown_pct": 0.9359
+      },
+      {
+        "trade": 67,
+        "evaluated_at": "2026-01-21T15:05:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.1931,
+        "account_return_pct": 0.3862,
+        "equity": 13292.75,
+        "drawdown_pct": 0.5533
+      },
+      {
+        "trade": 68,
+        "evaluated_at": "2026-01-21T15:10:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0791,
+        "account_return_pct": 0.1582,
+        "equity": 13313.78,
+        "drawdown_pct": 0.396
+      },
+      {
+        "trade": 69,
+        "evaluated_at": "2026-01-22T15:35:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.2161,
+        "account_return_pct": 0.4322,
+        "equity": 13371.32,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 70,
+        "evaluated_at": "2026-01-23T15:25:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.11,
+        "account_return_pct": 0.22,
+        "equity": 13400.74,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 71,
+        "evaluated_at": "2026-01-26T16:00:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.009,
+        "account_return_pct": 0.018,
+        "equity": 13403.15,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 72,
+        "evaluated_at": "2026-02-02T15:05:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 1.504,
+        "account_return_pct": 3.008,
+        "equity": 13806.32,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 73,
+        "evaluated_at": "2026-02-06T16:20:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.8001,
+        "account_return_pct": 1.6002,
+        "equity": 14027.25,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 74,
+        "evaluated_at": "2026-02-06T16:30:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.1707,
+        "account_return_pct": 0.3414,
+        "equity": 14075.14,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 75,
+        "evaluated_at": "2026-02-09T15:55:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.3693,
+        "account_return_pct": 0.7386,
+        "equity": 14179.09,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 76,
+        "evaluated_at": "2026-02-13T15:40:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.7516,
+        "account_return_pct": 1.5032,
+        "equity": 14392.24,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 77,
+        "evaluated_at": "2026-02-13T16:45:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.1835,
+        "account_return_pct": 0.367,
+        "equity": 14445.05,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 78,
+        "evaluated_at": "2026-02-18T15:00:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.6089,
+        "account_return_pct": 1.2178,
+        "equity": 14620.97,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 79,
+        "evaluated_at": "2026-02-18T15:25:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.2003,
+        "account_return_pct": 0.4006,
+        "equity": 14679.54,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 80,
+        "evaluated_at": "2026-02-19T15:35:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0549,
+        "account_return_pct": 0.1098,
+        "equity": 14695.66,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 81,
+        "evaluated_at": "2026-02-20T15:00:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.3861,
+        "account_return_pct": 0.7722,
+        "equity": 14809.14,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 82,
+        "evaluated_at": "2026-02-24T15:25:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": -1.3923,
+        "account_return_pct": -2.7846,
+        "equity": 14396.76,
+        "drawdown_pct": 2.7846
+      },
+      {
+        "trade": 83,
+        "evaluated_at": "2026-02-24T15:25:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.6285,
+        "account_return_pct": 1.257,
+        "equity": 14577.73,
+        "drawdown_pct": 1.5626
+      },
+      {
+        "trade": 84,
+        "evaluated_at": "2026-02-27T15:45:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0202,
+        "account_return_pct": 0.0404,
+        "equity": 14583.62,
+        "drawdown_pct": 1.5228
+      },
+      {
+        "trade": 85,
+        "evaluated_at": "2026-03-02T15:40:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.1428,
+        "account_return_pct": 0.2856,
+        "equity": 14625.27,
+        "drawdown_pct": 1.2416
+      },
+      {
+        "trade": 86,
+        "evaluated_at": "2026-03-04T15:10:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.9695,
+        "account_return_pct": 1.939,
+        "equity": 14908.85,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 87,
+        "evaluated_at": "2026-03-05T15:00:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": -1.1556,
+        "account_return_pct": -2.3112,
+        "equity": 14564.28,
+        "drawdown_pct": 2.3112
+      },
+      {
+        "trade": 88,
+        "evaluated_at": "2026-03-06T15:30:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.1855,
+        "account_return_pct": 0.371,
+        "equity": 14618.31,
+        "drawdown_pct": 1.9488
+      },
+      {
+        "trade": 89,
+        "evaluated_at": "2026-03-09T14:45:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0853,
+        "account_return_pct": 0.1706,
+        "equity": 14643.25,
+        "drawdown_pct": 1.7815
+      },
+      {
+        "trade": 90,
+        "evaluated_at": "2026-03-10T15:00:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0397,
+        "account_return_pct": 0.0794,
+        "equity": 14654.88,
+        "drawdown_pct": 1.7035
+      },
+      {
+        "trade": 91,
+        "evaluated_at": "2026-03-10T15:35:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.1317,
+        "account_return_pct": 0.2634,
+        "equity": 14693.48,
+        "drawdown_pct": 1.4446
+      },
+      {
+        "trade": 92,
+        "evaluated_at": "2026-03-19T13:55:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.3734,
+        "account_return_pct": 0.7468,
+        "equity": 14803.21,
+        "drawdown_pct": 0.7086
+      },
+      {
+        "trade": 93,
+        "evaluated_at": "2026-03-19T15:05:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": -1.2232,
+        "account_return_pct": -2.4464,
+        "equity": 14441.06,
+        "drawdown_pct": 3.1377
+      },
+      {
+        "trade": 94,
+        "evaluated_at": "2026-03-23T15:00:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.4583,
+        "account_return_pct": 0.9166,
+        "equity": 14573.43,
+        "drawdown_pct": 2.2498
+      },
+      {
+        "trade": 95,
+        "evaluated_at": "2026-03-24T15:00:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.5472,
+        "account_return_pct": 1.0944,
+        "equity": 14732.92,
+        "drawdown_pct": 1.18
+      },
+      {
+        "trade": 96,
+        "evaluated_at": "2026-03-31T13:55:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.213,
+        "account_return_pct": 0.426,
+        "equity": 14795.68,
+        "drawdown_pct": 0.7591
+      },
+      {
+        "trade": 97,
+        "evaluated_at": "2026-04-01T14:25:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.2778,
+        "account_return_pct": 0.5556,
+        "equity": 14877.89,
+        "drawdown_pct": 0.2077
+      },
+      {
+        "trade": 98,
+        "evaluated_at": "2026-04-02T14:25:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 2.6504,
+        "account_return_pct": 5.3008,
+        "equity": 15666.54,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 99,
+        "evaluated_at": "2026-04-02T14:30:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 2.8005,
+        "account_return_pct": 5.601,
+        "equity": 16544.02,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 100,
+        "evaluated_at": "2026-04-09T14:05:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": -0.6834,
+        "account_return_pct": -1.3668,
+        "equity": 16317.9,
+        "drawdown_pct": 1.3668
+      },
+      {
+        "trade": 101,
+        "evaluated_at": "2026-04-13T14:45:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.2695,
+        "account_return_pct": 0.539,
+        "equity": 16405.85,
+        "drawdown_pct": 0.8352
+      },
+      {
+        "trade": 102,
+        "evaluated_at": "2026-04-14T14:35:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0096,
+        "account_return_pct": 0.0192,
+        "equity": 16409.0,
+        "drawdown_pct": 0.8161
+      },
+      {
+        "trade": 103,
+        "evaluated_at": "2026-04-15T14:30:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0922,
+        "account_return_pct": 0.1844,
+        "equity": 16439.26,
+        "drawdown_pct": 0.6332
+      },
+      {
+        "trade": 104,
+        "evaluated_at": "2026-04-17T14:50:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0426,
+        "account_return_pct": 0.0852,
+        "equity": 16453.26,
+        "drawdown_pct": 0.5486
+      },
+      {
+        "trade": 105,
+        "evaluated_at": "2026-04-17T15:50:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 1.2564,
+        "account_return_pct": 2.5128,
+        "equity": 16866.7,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 106,
+        "evaluated_at": "2026-04-20T14:10:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.1984,
+        "account_return_pct": 0.3968,
+        "equity": 16933.63,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 107,
+        "evaluated_at": "2026-04-22T15:30:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": -0.3517,
+        "account_return_pct": -0.7034,
+        "equity": 16814.52,
+        "drawdown_pct": 0.7034
+      },
+      {
+        "trade": 108,
+        "evaluated_at": "2026-04-24T15:45:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.2737,
+        "account_return_pct": 0.5474,
+        "equity": 16906.56,
+        "drawdown_pct": 0.1599
+      },
+      {
+        "trade": 109,
+        "evaluated_at": "2026-04-29T14:40:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.0649,
+        "account_return_pct": 0.1298,
+        "equity": 16928.5,
+        "drawdown_pct": 0.0303
+      },
+      {
+        "trade": 110,
+        "evaluated_at": "2026-04-30T15:40:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.5185,
+        "account_return_pct": 1.037,
+        "equity": 17104.05,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 111,
+        "evaluated_at": "2026-05-01T13:50:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.5454,
+        "account_return_pct": 1.0908,
+        "equity": 17290.62,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 112,
+        "evaluated_at": "2026-05-04T14:30:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0159,
+        "account_return_pct": 0.0318,
+        "equity": 17296.12,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 113,
+        "evaluated_at": "2026-05-05T15:20:00+00:00",
+        "ticker": "TNA",
+        "trade_return_pct": 0.0156,
+        "account_return_pct": 0.0312,
+        "equity": 17301.52,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 114,
+        "evaluated_at": "2026-05-06T15:55:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.2197,
+        "account_return_pct": 0.4394,
+        "equity": 17377.54,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 115,
+        "evaluated_at": "2026-05-07T14:30:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.5157,
+        "account_return_pct": 1.0314,
+        "equity": 17556.77,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 116,
+        "evaluated_at": "2026-05-08T15:30:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.2803,
+        "account_return_pct": 0.5606,
+        "equity": 17655.2,
+        "drawdown_pct": 0.0
+      },
+      {
+        "trade": 117,
+        "evaluated_at": "2026-05-14T14:40:00+00:00",
+        "ticker": "TQQQ",
+        "trade_return_pct": 0.1775,
+        "account_return_pct": 0.355,
+        "equity": 17717.87,
+        "drawdown_pct": 0.0
+      }
+    ]
+  },
+  "start_date": "2025-05-20",
+  "end_date": "2026-05-19",
+  "symbols": [
+    "TNA",
+    "TQQQ",
+    "SPY"
+  ],
+  "benchmark": "SPY",
+  "feed": "iex",
+  "timeout_minutes": 60,
+  "exit_strategy": "time_profit",
+  "profit_exit_minutes": 15,
+  "initial_equity": 10000.0,
+  "leverage": 2.0,
+  "entry_start_time": "09:35",
+  "entry_end_time": "11:59",
+  "min_score": 80.0,
+  "max_score": 95.0,
+  "blocked_market_regimes": [],
+  "blocked_volatility_regimes": [
+    "low_vol"
+  ],
+  "backtest_dedupe": "daily_symbol_direction"
+}

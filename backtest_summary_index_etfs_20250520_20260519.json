@@ -1,0 +1,222 @@
+{
+  "generated_at": "2026-05-20T14:49:44.332266+00:00",
+  "total_signals": 127,
+  "win_rate": 51.97,
+  "average_rr_achieved": 0.0989,
+  "profit_factor": 1.2725,
+  "expectancy_per_trade": 0.0349,
+  "per_symbol": {
+    "DIA": {
+      "signals": 43,
+      "win_rate": 41.86,
+      "average_rr_achieved": 0.0686,
+      "profit_factor": 1.2592,
+      "expectancy_per_trade": 0.0244
+    },
+    "IWM": {
+      "signals": 64,
+      "win_rate": 53.12,
+      "average_rr_achieved": 0.0506,
+      "profit_factor": 1.0896,
+      "expectancy_per_trade": 0.0152
+    },
+    "QQQ": {
+      "signals": 20,
+      "win_rate": 70.0,
+      "average_rr_achieved": 0.3186,
+      "profit_factor": 2.7243,
+      "expectancy_per_trade": 0.1208
+    }
+  },
+  "per_setup": {
+    "flow_continuation": {
+      "signals": 50,
+      "win_rate": 50.0,
+      "average_rr_achieved": -0.0001,
+      "profit_factor": 0.9275,
+      "expectancy_per_trade": -0.0122
+    },
+    "mean_reversion": {
+      "signals": 77,
+      "win_rate": 53.25,
+      "average_rr_achieved": 0.1632,
+      "profit_factor": 1.641,
+      "expectancy_per_trade": 0.0656
+    }
+  },
+  "per_direction": {
+    "long": {
+      "signals": 127,
+      "win_rate": 51.97,
+      "average_rr_achieved": 0.0989,
+      "profit_factor": 1.2725,
+      "expectancy_per_trade": 0.0349
+    }
+  },
+  "per_score_bucket": {
+    "80-89": {
+      "signals": 124,
+      "win_rate": 50.81,
+      "average_rr_achieved": 0.0854,
+      "profit_factor": 1.1499,
+      "expectancy_per_trade": 0.0197
+    },
+    "90-99": {
+      "signals": 3,
+      "win_rate": 100.0,
+      "average_rr_achieved": 0.6567,
+      "profit_factor": null,
+      "expectancy_per_trade": 0.6658
+    }
+  },
+  "per_regime": {
+    "bear_trend": {
+      "signals": 76,
+      "win_rate": 53.95,
+      "average_rr_achieved": 0.1931,
+      "profit_factor": 1.7672,
+      "expectancy_per_trade": 0.0764
+    },
+    "bearish_vwap": {
+      "signals": 6,
+      "win_rate": 66.67,
+      "average_rr_achieved": -0.0476,
+      "profit_factor": 1.0094,
+      "expectancy_per_trade": 0.0006
+    },
+    "bull_trend": {
+      "signals": 32,
+      "win_rate": 43.75,
+      "average_rr_achieved": -0.0612,
+      "profit_factor": 0.7069,
+      "expectancy_per_trade": -0.0532
+    },
+    "bullish_vwap": {
+      "signals": 9,
+      "win_rate": 55.56,
+      "average_rr_achieved": -0.0437,
+      "profit_factor": 0.7362,
+      "expectancy_per_trade": -0.0564
+    },
+    "neutral_chop": {
+      "signals": 4,
+      "win_rate": 50.0,
+      "average_rr_achieved": 0.1311,
+      "profit_factor": 2.3898,
+      "expectancy_per_trade": 0.2085
+    }
+  },
+  "per_volatility_regime": {
+    "high_vol": {
+      "signals": 49,
+      "win_rate": 53.06,
+      "average_rr_achieved": 0.0286,
+      "profit_factor": 1.178,
+      "expectancy_per_trade": 0.0258
+    },
+    "low_vol": {
+      "signals": 1,
+      "win_rate": 100.0,
+      "average_rr_achieved": 0.9749,
+      "profit_factor": null,
+      "expectancy_per_trade": 0.3183
+    },
+    "normal_vol": {
+      "signals": 77,
+      "win_rate": 50.65,
+      "average_rr_achieved": 0.1323,
+      "profit_factor": 1.3108,
+      "expectancy_per_trade": 0.0371
+    }
+  },
+  "per_combined_regime": {
+    "bear_trend_high_vol": {
+      "signals": 20,
+      "win_rate": 65.0,
+      "average_rr_achieved": 0.1332,
+      "profit_factor": 1.9341,
+      "expectancy_per_trade": 0.0925
+    },
+    "bear_trend_normal_vol": {
+      "signals": 56,
+      "win_rate": 50.0,
+      "average_rr_achieved": 0.2145,
+      "profit_factor": 1.7081,
+      "expectancy_per_trade": 0.0707
+    },
+    "bearish_vwap_high_vol": {
+      "signals": 1,
+      "win_rate": 0.0,
+      "average_rr_achieved": -1.0,
+      "profit_factor": 0.0,
+      "expectancy_per_trade": -0.3024
+    },
+    "bearish_vwap_normal_vol": {
+      "signals": 5,
+      "win_rate": 80.0,
+      "average_rr_achieved": 0.1429,
+      "profit_factor": 4.7408,
+      "expectancy_per_trade": 0.0612
+    },
+    "bull_trend_high_vol": {
+      "signals": 23,
+      "win_rate": 43.48,
+      "average_rr_achieved": -0.0533,
+      "profit_factor": 0.6282,
+      "expectancy_per_trade": -0.0666
+    },
+    "bull_trend_normal_vol": {
+      "signals": 9,
+      "win_rate": 44.44,
+      "average_rr_achieved": -0.0814,
+      "profit_factor": 0.8994,
+      "expectancy_per_trade": -0.0188
+    },
+    "bullish_vwap_high_vol": {
+      "signals": 3,
+      "win_rate": 66.67,
+      "average_rr_achieved": 0.0537,
+      "profit_factor": 1.9736,
+      "expectancy_per_trade": 0.0935
+    },
+    "bullish_vwap_low_vol": {
+      "signals": 1,
+      "win_rate": 100.0,
+      "average_rr_achieved": 0.9749,
+      "profit_factor": null,
+      "expectancy_per_trade": 0.3183
+    },
+    "bullish_vwap_normal_vol": {
+      "signals": 5,
+      "win_rate": 40.0,
+      "average_rr_achieved": -0.3059,
+      "profit_factor": 0.3241,
+      "expectancy_per_trade": -0.2214
+    },
+    "neutral_chop_high_vol": {
+      "signals": 2,
+      "win_rate": 50.0,
+      "average_rr_achieved": 0.4001,
+      "profit_factor": 3.3574,
+      "expectancy_per_trade": 0.4841
+    },
+    "neutral_chop_normal_vol": {
+      "signals": 2,
+      "win_rate": 50.0,
+      "average_rr_achieved": -0.1379,
+      "profit_factor": 0.2914,
+      "expectancy_per_trade": -0.0671
+    }
+  },
+  "start_date": "2025-05-20",
+  "end_date": "2026-05-19",
+  "symbols": [
+    "QQQ",
+    "DIA",
+    "SPY",
+    "IWM"
+  ],
+  "benchmark": "SPY",
+  "feed": "iex",
+  "timeout_minutes": 60
+}

@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-05-20T14:11:02.041633+00:00",
+  "total_signals": 383,
+  "win_rate": 45.69,
+  "average_rr_achieved": -0.0036,
+  "profit_factor": 0.9208,
+  "expectancy_per_trade": -0.015,
+  "per_symbol": {
+    "AAPL": {
+      "signals": 96,
+      "win_rate": 55.21,
+      "average_rr_achieved": 0.0899,
+      "profit_factor": 1.2279,
+      "expectancy_per_trade": 0.0335
+    },
+    "AMZN": {
+      "signals": 51,
+      "win_rate": 47.06,
+      "average_rr_achieved": -0.0738,
+      "profit_factor": 0.6917,
+      "expectancy_per_trade": -0.0614
+    },
+    "GOOGL": {
+      "signals": 43,
+      "win_rate": 34.88,
+      "average_rr_achieved": -0.1583,
+      "profit_factor": 0.6495,
+      "expectancy_per_trade": -0.0786
+    },
+    "META": {
+      "signals": 115,
+      "win_rate": 40.0,
+      "average_rr_achieved": 0.0194,
+      "profit_factor": 0.9875,
+      "expectancy_per_trade": -0.0022
+    },
+    "MSFT": {
+      "signals": 78,
+      "win_rate": 47.44,
+      "average_rr_achieved": -0.0211,
+      "profit_factor": 0.8827,
+      "expectancy_per_trade": -0.0286
+    }
+  },
+  "per_setup": {
+    "flow_continuation": {
+      "signals": 383,
+      "win_rate": 45.69,
+      "average_rr_achieved": -0.0036,
+      "profit_factor": 0.9208,
+      "expectancy_per_trade": -0.015
+    }
+  },
+  "per_direction": {
+    "long": {
+      "signals": 383,
+      "win_rate": 45.69,
+      "average_rr_achieved": -0.0036,
+      "profit_factor": 0.9208,
+      "expectancy_per_trade": -0.015
+    }
+  },
+  "per_score_bucket": {
+    "50-59": {
+      "signals": 28,
+      "win_rate": 46.43,
+      "average_rr_achieved": 0.1004,
+      "profit_factor": 1.3316,
+      "expectancy_per_trade": 0.0576
+    },
+    "60-69": {
+      "signals": 162,
+      "win_rate": 45.06,
+      "average_rr_achieved": -0.004,
+      "profit_factor": 0.9785,
+      "expectancy_per_trade": -0.0034
+    },
+    "70-79": {
+      "signals": 138,
+      "win_rate": 49.28,
+      "average_rr_achieved": 0.0157,
+      "profit_factor": 0.9862,
+      "expectancy_per_trade": -0.0028
+    },
+    "80-89": {
+      "signals": 52,
+      "win_rate": 40.38,
+      "average_rr_achieved": -0.0609,
+      "profit_factor": 0.6461,
+      "expectancy_per_trade": -0.0831
+    },
+    "90-99": {
+      "signals": 3,
+      "win_rate": 0.0,
+      "average_rr_achieved": -0.8442,
+      "profit_factor": 0.0,
+      "expectancy_per_trade": -0.7062
+    }
+  },
+  "start_date": "2026-05-01",
+  "end_date": "2026-05-19",
+  "symbols": [
+    "MSFT",
+    "META",
+    "GOOGL",
+    "AMZN",
+    "AAPL",
+    "SPY"
+  ],
+  "benchmark": "SPY",
+  "feed": "iex",
+  "timeout_minutes": 60
+}

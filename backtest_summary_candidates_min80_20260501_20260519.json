@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-05-20T14:13:11.299579+00:00",
+  "total_signals": 199,
+  "win_rate": 54.77,
+  "average_rr_achieved": 0.1392,
+  "profit_factor": 1.9594,
+  "expectancy_per_trade": 0.2854,
+  "per_symbol": {
+    "AAPL": {
+      "signals": 18,
+      "win_rate": 38.89,
+      "average_rr_achieved": -0.0074,
+      "profit_factor": 0.6082,
+      "expectancy_per_trade": -0.075
+    },
+    "AMD": {
+      "signals": 39,
+      "win_rate": 48.72,
+      "average_rr_achieved": 0.0867,
+      "profit_factor": 1.4014,
+      "expectancy_per_trade": 0.1344
+    },
+    "COIN": {
+      "signals": 52,
+      "win_rate": 75.0,
+      "average_rr_achieved": 0.2434,
+      "profit_factor": 2.9385,
+      "expectancy_per_trade": 0.6896
+    },
+    "HOOD": {
+      "signals": 10,
+      "win_rate": 60.0,
+      "average_rr_achieved": -0.0028,
+      "profit_factor": 1.7829,
+      "expectancy_per_trade": 0.2858
+    },
+    "INTC": {
+      "signals": 38,
+      "win_rate": 52.63,
+      "average_rr_achieved": 0.2003,
+      "profit_factor": 2.2549,
+      "expectancy_per_trade": 0.3458
+    },
+    "MSFT": {
+      "signals": 11,
+      "win_rate": 36.36,
+      "average_rr_achieved": 0.0688,
+      "profit_factor": 0.8018,
+      "expectancy_per_trade": -0.0517
+    },
+    "TSLA": {
+      "signals": 31,
+      "win_rate": 45.16,
+      "average_rr_achieved": 0.1115,
+      "profit_factor": 1.2233,
+      "expectancy_per_trade": 0.0518
+    }
+  },
+  "per_setup": {
+    "flow_continuation": {
+      "signals": 199,
+      "win_rate": 54.77,
+      "average_rr_achieved": 0.1392,
+      "profit_factor": 1.9594,
+      "expectancy_per_trade": 0.2854
+    }
+  },
+  "per_direction": {
+    "long": {
+      "signals": 199,
+      "win_rate": 54.77,
+      "average_rr_achieved": 0.1392,
+      "profit_factor": 1.9594,
+      "expectancy_per_trade": 0.2854
+    }
+  },
+  "per_score_bucket": {
+    "80-89": {
+      "signals": 164,
+      "win_rate": 54.88,
+      "average_rr_achieved": 0.1604,
+      "profit_factor": 2.1427,
+      "expectancy_per_trade": 0.319
+    },
+    "90-99": {
+      "signals": 35,
+      "win_rate": 54.29,
+      "average_rr_achieved": 0.0399,
+      "profit_factor": 1.3333,
+      "expectancy_per_trade": 0.1276
+    }
+  },
+  "start_date": "2026-05-01",
+  "end_date": "2026-05-19",
+  "symbols": [
+    "COIN",
+    "HOOD",
+    "TSLA",
+    "INTC",
+    "AMD",
+    "AAPL",
+    "MSFT",
+    "SPY"
+  ],
+  "benchmark": "SPY",
+  "feed": "iex",
+  "timeout_minutes": 60
+}

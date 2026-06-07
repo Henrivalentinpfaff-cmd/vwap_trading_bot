@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-05-20T14:12:29.359845+00:00",
+  "total_signals": 432,
+  "win_rate": 49.31,
+  "average_rr_achieved": 0.0135,
+  "profit_factor": 1.2811,
+  "expectancy_per_trade": 0.0892,
+  "per_symbol": {
+    "COIN": {
+      "signals": 96,
+      "win_rate": 65.62,
+      "average_rr_achieved": 0.1844,
+      "profit_factor": 2.3229,
+      "expectancy_per_trade": 0.5117
+    },
+    "HOOD": {
+      "signals": 58,
+      "win_rate": 51.72,
+      "average_rr_achieved": 0.0563,
+      "profit_factor": 1.775,
+      "expectancy_per_trade": 0.2089
+    },
+    "PLTR": {
+      "signals": 51,
+      "win_rate": 43.14,
+      "average_rr_achieved": -0.1375,
+      "profit_factor": 0.5137,
+      "expectancy_per_trade": -0.1717
+    },
+    "SHOP": {
+      "signals": 67,
+      "win_rate": 44.78,
+      "average_rr_achieved": -0.0312,
+      "profit_factor": 0.8161,
+      "expectancy_per_trade": -0.0594
+    },
+    "TSLA": {
+      "signals": 105,
+      "win_rate": 47.62,
+      "average_rr_achieved": 0.0797,
+      "profit_factor": 1.2244,
+      "expectancy_per_trade": 0.054
+    },
+    "UBER": {
+      "signals": 55,
+      "win_rate": 32.73,
+      "average_rr_achieved": -0.2619,
+      "profit_factor": 0.1943,
+      "expectancy_per_trade": -0.2842
+    }
+  },
+  "per_setup": {
+    "flow_continuation": {
+      "signals": 432,
+      "win_rate": 49.31,
+      "average_rr_achieved": 0.0135,
+      "profit_factor": 1.2811,
+      "expectancy_per_trade": 0.0892
+    }
+  },
+  "per_direction": {
+    "long": {
+      "signals": 432,
+      "win_rate": 49.31,
+      "average_rr_achieved": 0.0135,
+      "profit_factor": 1.2811,
+      "expectancy_per_trade": 0.0892
+    }
+  },
+  "per_score_bucket": {
+    "50-59": {
+      "signals": 12,
+      "win_rate": 50.0,
+      "average_rr_achieved": -0.0207,
+      "profit_factor": 1.1184,
+      "expectancy_per_trade": 0.0384
+    },
+    "60-69": {
+      "signals": 119,
+      "win_rate": 47.9,
+      "average_rr_achieved": 0.0149,
+      "profit_factor": 1.0718,
+      "expectancy_per_trade": 0.0177
+    },
+    "70-79": {
+      "signals": 169,
+      "win_rate": 46.75,
+      "average_rr_achieved": -0.0042,
+      "profit_factor": 1.1738,
+      "expectancy_per_trade": 0.0581
+    },
+    "80-89": {
+      "signals": 104,
+      "win_rate": 53.85,
+      "average_rr_achieved": 0.0466,
+      "profit_factor": 1.6323,
+      "expectancy_per_trade": 0.2202
+    },
+    "90-99": {
+      "signals": 28,
+      "win_rate": 53.57,
+      "average_rr_achieved": 0.0064,
+      "profit_factor": 1.2909,
+      "expectancy_per_trade": 0.1159
+    }
+  },
+  "start_date": "2026-05-01",
+  "end_date": "2026-05-19",
+  "symbols": [
+    "TSLA",
+    "PLTR",
+    "COIN",
+    "HOOD",
+    "SHOP",
+    "UBER",
+    "SPY"
+  ],
+  "benchmark": "SPY",
+  "feed": "iex",
+  "timeout_minutes": 60
+}

@@ -1,0 +1,3 @@
+symbol,trades,win_rate_%,profit_factor,avg_account_trade_%,median_account_trade_%,compounded_account_return_%,gross_profit_%,gross_loss_%,best_trade_%,worst_trade_%
+TNA,255.0,77.25,1.5173,0.469,0.7284,196.3654,350.8305,-231.2238,8.4015,-9.3816
+TQQQ,379.0,78.89,1.5351,0.3783,0.5121,266.4194,411.3147,-267.9321,24.4671,-8.7513

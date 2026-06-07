@@ -1,0 +1,50 @@
+[
+  {
+    "symbol": "TNA",
+    "timestamp": "2026-06-02T15:48:00+00:00",
+    "close": 69.2,
+    "vwap": 68.86606413316198,
+    "vwap_distance_pct": 0.48490627574171763,
+    "vwap_distance_z": 0.3071847995685301,
+    "session_return_pct": 2.7621027621027583,
+    "benchmark_return_pct": 0.331480038562626,
+    "residual_return_pct": 2.4306227235401323,
+    "volume_ratio_20m": 1.5765765765765767,
+    "vwap_slope_15m_pct": 0.09648468282457134,
+    "cum_volume": 27235.0,
+    "cum_dollar_volume": 1875567.2566666666,
+    "minute_index": 78
+  },
+  {
+    "symbol": "TQQQ",
+    "timestamp": "2026-06-02T15:57:00+00:00",
+    "close": 87.04,
+    "vwap": 86.11322779153726,
+    "vwap_distance_pct": 1.0762251424441773,
+    "vwap_distance_z": 0.8579460072427755,
+    "session_return_pct": 1.2799627647195777,
+    "benchmark_return_pct": 0.32223557533577196,
+    "residual_return_pct": 0.9577271893838057,
+    "volume_ratio_20m": 0.9622222222222222,
+    "vwap_slope_15m_pct": 0.04123748514621717,
+    "cum_volume": 381555.0,
+    "cum_dollar_volume": 32856932.63,
+    "minute_index": 143
+  },
+  {
+    "symbol": "SPY",
+    "timestamp": "2026-06-02T15:57:00+00:00",
+    "close": 759.65,
+    "vwap": 758.4564471231497,
+    "vwap_distance_pct": 0.15736604011706432,
+    "vwap_distance_z": 0.8116280008945217,
+    "session_return_pct": 0.32223557533577196,
+    "benchmark_return_pct": 0.32223557533577196,
+    "residual_return_pct": 0.0,
+    "volume_ratio_20m": 1.940482874789444,
+    "vwap_slope_15m_pct": 0.013359565403781026,
+    "cum_volume": 463325.0,
+    "cum_dollar_volume": 351411833.36333334,
+    "minute_index": 148
+  }
+]
